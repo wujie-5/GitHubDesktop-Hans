@@ -1,5 +1,9 @@
 # GitHubDesktop-Hans
 
+[![Latest Release](https://img.shields.io/github/v/release/wujie-5/GitHubDesktop-Hans?label=Release&color=blue)](https://github.com/wujie-5/GitHubDesktop-Hans/releases/latest)
+[![Build](https://github.com/wujie-5/GitHubDesktop-Hans/actions/workflows/build.yml/badge.svg)](https://github.com/wujie-5/GitHubDesktop-Hans/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 给 **Windows 版 GitHub Desktop** 做简体中文汉化的单文件工具：**双击即用、零依赖、应用更新后自动重新汉化**。
 
 > 形态参考 [Antigravity-Hans](https://github.com/yuexps/Antigravity-Hans)：单文件 + 托盘 + 后台守护 + 一键还原 + 命令行参数。本项目不含其代码，仅借鉴交互形态。
