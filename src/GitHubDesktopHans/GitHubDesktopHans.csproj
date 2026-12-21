@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AssemblyName>GitHubDesktop-Hans</AssemblyName>
+    <RootNamespace>GitHubDesktopHans</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <Product>GitHubDesktop-Hans</Product>
+    <AssemblyTitle>GitHub Desktop 汉化工具</AssemblyTitle>
+    <Description>GitHub Desktop 汉化工具，支持更新后自动重新汉化</Description>
+    <Company>GitHubDesktop-Hans</Company>
+    <Copyright>Copyright (c) GitHubDesktop-Hans Contributors</Copyright>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="rules\localization.json" LogicalName="localization.json" />
+    <EmbeddedResource Include="rules\extra.json" LogicalName="extra.json" />
+  </ItemGroup>
+
+</Project>

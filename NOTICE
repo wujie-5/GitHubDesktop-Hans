@@ -1,0 +1,32 @@
+# 第三方组件与数据说明（NOTICE）
+
+本项目采用 MIT 许可（见 LICENSE）。其中附带的部分数据与灵感来源如下。
+
+## 1. 翻译规则数据
+
+`src/GitHubDesktopHans/rules/localization.json` 的基础规则数据来自：
+
+- 项目：cngege/GitHubDesktop2Chinese
+- 地址：https://github.com/cngege/GitHubDesktop2Chinese
+- 许可：Apache License 2.0（http://www.apache.org/licenses/LICENSE-2.0）
+
+本项目对该数据做了以下修改：
+
+1. 反解规则中的排版字符（`…` 等）以匹配 GitHub Desktop 4.x 的 `\uXXXX` 转义写法的预处理在引擎侧完成，规则文件本身保持数据形态；
+2. 移除了译文中作者附加的装饰性表情字符（🍥、🎀 等），以免影响界面显示；
+3. 规则文件的序列化格式由原项目重新格式化（内容不变）。
+
+`src/GitHubDesktopHans/rules/extra.json` 为本项目自行编写（4.x 新增菜单/文案补充与中文润色），同为 MIT 许可。
+
+## 2. 交互形态灵感
+
+- 项目：yuexps/Antigravity-Hans
+- 地址：https://github.com/yuexps/Antigravity-Hans
+- 说明：本项目未使用其代码，仅参考其「单文件 + 托盘 + 自动汉化守护 + 一键还原 + 命令行参数」的产品形态。
+
+## 3. 被汉化的软件
+
+- 项目：desktop/desktop（GitHub Desktop）
+- 地址：https://github.com/desktop/desktop
+- 许可：MIT License
+- 说明：本工具仅在本机修改其安装目录内的 `main.js` 与 `renderer.js`，不重新分发该软件本体。

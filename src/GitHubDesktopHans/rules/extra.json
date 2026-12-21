@@ -1,0 +1,115 @@
+{
+ "_comment": "4.0.2-beta1 补充规则：上游规则未覆盖的菜单项与新增 Copilot 文案。规则按顺序执行，长串在前避免被短串截断。",
+ "main": [
+  [
+   "Force P&ush…",
+   "强制推送…(&U)"
+  ],
+  [
+   "Force P&ush",
+   "强制推送(&U)"
+  ],
+  [
+   "\"P&ush\"",
+   "\"推送(&U)\""
+  ],
+  [
+   "&Stash all changes…",
+   "暂存全部更改…(&S)"
+  ],
+  [
+   "&Stash all changes",
+   "暂存全部更改(&S)"
+  ],
+  [
+   "H&ide stashed changes",
+   "隐藏暂存的更改(&I)"
+  ],
+  [
+   "Sho&w stashed changes",
+   "显示暂存的更改(&W)"
+  ],
+  [
+   "\"&Remove…\"",
+   "\"移除…(&R)\""
+  ],
+  [
+   "\"&Remove\"",
+   "\"移除(&R)\""
+  ],
+  [
+   "View &pull request on GitHub",
+   "在 GitHub 上查看拉取请求(&P)"
+  ],
+  [
+   "Create &pull request",
+   "创建拉取请求(&P)"
+  ],
+  [
+   "Toggle Chan&ges Filter",
+   "切换更改内容过滤器(&G)"
+  ],
+  [
+   "\"Hide\":\"Show\"",
+   "\"隐藏\":\"显示\""
+  ],
+  [
+   "`&Open in ",
+   "`用 "
+  ],
+  [
+   "\"external editor\"",
+   "\"外部编辑器\""
+  ]
+ ],
+ "renderer": [
+  [
+   "\"Add provider…\"",
+   "\"添加提供方…\""
+  ],
+  [
+   "\"Add model…\"",
+   "\"添加模型…\""
+  ],
+  [
+   "\"Copilot is on it…\"",
+   "\"Copilot 正在处理…\""
+  ],
+  [
+   "\"Grouping your changes into one or more commits and writing a message for each.\"",
+   "\"正在将你的更改归并为一条或多条提交，并为每条提交撰写说明。\""
+  ],
+  [
+   "okButtonText:\"Close\"",
+   "okButtonText:\"关闭\""
+  ],
+  [
+   "\"Continue in browser\"",
+   "\"在浏览器中继续\""
+  ],
+  [
+   "\"添加一个存储以立即开始工作！\"",
+   "\"添加一个仓库，立即开始协作！\""
+  ],
+  [
+   "placeholderText:\"过滤您的仓库\"",
+   "placeholderText:\"筛选仓库\""
+  ],
+  [
+   "\"从网络上克隆一个新仓库…\"",
+   "\"克隆远程仓库…\""
+  ],
+  [
+   "\"创建一个新仓库到本地…\"",
+   "\"在本地创建新仓库…\""
+  ],
+  [
+   "\"从本地添加一个已存在的仓库…\"",
+   "\"添加本地已有仓库…\""
+  ],
+  [
+   "\"专业提示！\"",
+   "\"提示：\""
+  ]
+ ]
+}

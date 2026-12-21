@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+install-state.json
+reports/
+backup/
+node_modules/
